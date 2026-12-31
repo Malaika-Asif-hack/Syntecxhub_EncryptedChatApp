@@ -1,3 +1,6 @@
 chat_logs/
 __pycache__/
 .venv/
+*.py[cod]
+.pytest_cache/
+.env
